@@ -127,6 +127,8 @@ function setupMenu(api, attempt) {
 }
 
 function main(context) {
+  context.requireVersion('<2.0.0');
+
   context.once(() => {
     setupMenu(context.api, 0);
   });
